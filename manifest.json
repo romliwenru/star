@@ -46,14 +46,14 @@ addEventListener("fetch", event => {
       purpose: "any maskable"
       },
       {
-      src: "\/main\/android-icon-192x192.png",
+      src: "\/main\/android-chrome-192x192.png",
       sizes: "192x192",
       type: "image\/png",
       density: "4.0",
       purpose: "any maskable"
       },
       {
-      src: "\/main\/android-icon-512x512.png",
+      src: "\/main\/android-chrome-512x512.png",
       sizes: "512x512",
       type: "image/png",
       density: "4.0",
