@@ -1,4 +1,4 @@
-const js = `
+
 importScripts('https://storage.googleapis.com/workbox-cdn/releases/5.1.2/workbox-sw.js');
 if (workbox) {
 workbox.core.skipWaiting();
@@ -53,16 +53,3 @@ self.addEventListener('activate', function(event) {
 else {
     console.log('Boo! Workbox didnt load ');
 }
-`
-
-async function handleRequest(request) {
-  return new Response(js, {
-    headers: {
-      "content-type": "application/javascript;charset=UTF-8",
-    },
-  })
-}
-
-addEventListener("fetch", event => {
-  return event.respondWith(handleRequest(event.request))
-})
